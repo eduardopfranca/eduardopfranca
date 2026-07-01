@@ -8,7 +8,16 @@ Today, I'm a Partner at **Quanty**, where I run research, design products, and m
 At **Madcap Assets**, I serve as an Operating Partner running the liquid products desk. Through Madcap, I also architected and built a pricing and risk management application for **Grupo Spasso** — handling complex hedging operations, pricing models, and the data infrastructure behind its commercial decisions.
 
 ### ⚙️ Background & Tech
+
 I transitioned from leading operations in civil engineering to diving deep into data science and quantitative finance. My work heavily involves:
+
+<div align="left">
+  <img src="https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI" />
+  <img src="https://img.shields.io/badge/Anthropic-1A1A1A?style=for-the-badge&logo=anthropic&logoColor=white" alt="Anthropic" />
+</div>
+
 * **Languages & Tools:** Python, Data Science ecosystems, App Engineering, and System Automation.
 * **Focus Areas:** Algorithmic Trading, Portfolio Modeling, Risk Management & Pricing Applications, LLMs/AI Agents, and Quantitative Finance.
 
